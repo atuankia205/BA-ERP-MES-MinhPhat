@@ -107,4 +107,4 @@ Do bản **Odoo 18 Community** không bao gồm các app *Quality* và *Shop Flo
 ## 6. Liên hệ
 - **Nguyễn Anh Tuấn** – Sinh viên năm 4, Trường CNTT & Truyền thông – ĐH Công nghiệp Hà Nội (HaUI)
 - **Định hướng:** Business Analyst / ERP & MES Implementation Consultant
-- **Email:** `nguyenanhtuanthcstp@gmail.com` · **GitHub:** https://github.com/atuankia205
+- **Email:** `atuankia205@gmail.com` · **GitHub:** https://github.com/atuankia205
