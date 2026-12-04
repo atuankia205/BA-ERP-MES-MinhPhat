@@ -100,7 +100,6 @@ Do bản **Odoo 18 Community** không bao gồm các app *Quality* và *Shop Flo
 | 10 | [10_UAT/](10_UAT/) | [Kế hoạch UAT](10_UAT/10a_Ke_hoach_UAT.md), [20 Test Case & Defect Log](10_UAT/10b_UAT_TestCases_and_DefectLog.xlsx), [Biên bản nghiệm thu Sign-off](10_UAT/10c_Bien_ban_Nghiem_thu_UAT.md) & [ảnh UAT](10_UAT/screenshots/) |
 | 11 | [11_Traceability/](11_Traceability/) | [Ma trận truy vết 2 chiều RTM (30/30 URD – 100% Pass)](11_Traceability/11_Ma_tran_Truy_vet_RTM.xlsx) |
 | 12 | [12_Huong_dan_su_dung/](12_Huong_dan_su_dung/) | [Sổ tay Thủ kho & Kế hoạch](12_Huong_dan_su_dung/12a_Huong_dan_Thu_kho_va_Ke_hoach.md), [Sổ tay Tổ trưởng, QC & Quản đốc](12_Huong_dan_su_dung/12b_Huong_dan_To_truong_va_QC.md) & [Slide đào tạo PowerPoint 10 trang](12_Huong_dan_su_dung/12c_Slide_Dao_tao_Nguoi_dung.pptx) |
-| 13 | [13_Portfolio/](13_Portfolio/) | [Bộ câu hỏi phỏng vấn BA ERP/MES](13_Portfolio/13a_Bo_cau_hoi_Phong_van_BA_ERP_MES.md) · [Case Study & CV](13_Portfolio/13b_Portfolio_Case_Study_va_Cap_nhat_CV.md) |
 
 ---
 
