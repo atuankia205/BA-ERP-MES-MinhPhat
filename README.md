@@ -4,8 +4,7 @@
 > **Doanh nghiệp mô phỏng:** Công ty Cổ phần Nội thất Minh Phát (sản xuất nội thất gỗ B2B theo đơn – Make-to-Order, 45 nhân sự, 2 ca)  
 > **Vai trò:** Business Analyst · ERP & MES Implementer (Nguyễn Anh Tuấn)  
 > **Nền tảng:** Odoo 18.0 Community · PostgreSQL 16 · Docker Compose · Custom Module `mes_production_log`  
-> **Thời gian thực hiện:** 25/11/2026 – 05/12/2026 (10 ngày)  
-> **Video Demo 5 phút:** `[Đang cập nhật link YouTube / Loom – Xem kịch bản tại 13_Portfolio/13a_Kich_ban_Video_Demo_5phut.md]`
+> **Thời gian thực hiện:** 25/11/2026 – 05/12/2026 (10 ngày)
 
 > [!NOTE]
 > Tên doanh nghiệp, nhân sự và các chỉ số hiện trạng/KPI mục tiêu là **giả định** phục vụ học tập. Toàn bộ hệ thống Odoo 18, dữ liệu gốc 2 cấp, mã nguồn module `mes_production_log`, **20 Test Case UAT** và **2 lỗi thực tế (`DEF-01`, `DEF-02`)** đều được cấu hình, lập trình và kiểm thử trực tiếp trên Docker.
@@ -101,7 +100,7 @@ Do bản **Odoo 18 Community** không bao gồm các app *Quality* và *Shop Flo
 | 10 | [10_UAT/](10_UAT/) | [Kế hoạch UAT](10_UAT/10a_Ke_hoach_UAT.md), [20 Test Case & Defect Log](10_UAT/10b_UAT_TestCases_and_DefectLog.xlsx), [Biên bản nghiệm thu Sign-off](10_UAT/10c_Bien_ban_Nghiem_thu_UAT.md) & [ảnh UAT](10_UAT/screenshots/) |
 | 11 | [11_Traceability/](11_Traceability/) | [Ma trận truy vết 2 chiều RTM (30/30 URD – 100% Pass)](11_Traceability/11_Ma_tran_Truy_vet_RTM.xlsx) |
 | 12 | [12_Huong_dan_su_dung/](12_Huong_dan_su_dung/) | [Sổ tay Thủ kho & Kế hoạch](12_Huong_dan_su_dung/12a_Huong_dan_Thu_kho_va_Ke_hoach.md), [Sổ tay Tổ trưởng, QC & Quản đốc](12_Huong_dan_su_dung/12b_Huong_dan_To_truong_va_QC.md) & [Slide đào tạo PowerPoint 10 trang](12_Huong_dan_su_dung/12c_Slide_Dao_tao_Nguoi_dung.pptx) |
-| 13 | [13_Portfolio/](13_Portfolio/) | [Kịch bản Video Demo 5 phút & Q&A phỏng vấn](13_Portfolio/13a_Kich_ban_Video_Demo_5phut.md) · [Case Study & CV](13_Portfolio/13b_Portfolio_Case_Study_va_Cap_nhat_CV.md) |
+| 13 | [13_Portfolio/](13_Portfolio/) | [Bộ câu hỏi phỏng vấn BA ERP/MES](13_Portfolio/13a_Bo_cau_hoi_Phong_van_BA_ERP_MES.md) · [Case Study & CV](13_Portfolio/13b_Portfolio_Case_Study_va_Cap_nhat_CV.md) |
 
 ---
 

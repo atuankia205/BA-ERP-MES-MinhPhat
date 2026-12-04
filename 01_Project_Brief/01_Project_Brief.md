@@ -128,7 +128,7 @@
 | 08 | Hệ thống Odoo đã cấu hình | 02/12 |
 | 09 | Module `mes_production_log` | 03/12 |
 | 10–11 | Hồ sơ UAT, ma trận truy vết | 04/12 |
-| 12–13 | Hướng dẫn sử dụng, slide đào tạo, video demo | 05/12 |
+| 12–13 | Hướng dẫn sử dụng, slide đào tạo, hồ sơ Portfolio | 05/12 |
 
 ## 7. Tiêu chí thành công của dự án
 1. URD và FRD được các key user "phê duyệt" (mô phỏng bằng biên bản xác nhận).
