@@ -1,0 +1,25 @@
+# Nhật ký nội bộ quá trình làm việc
+00_Nhat_ky/
+
+# File backup cơ sở dữ liệu nặng
+08_Odoo_Config/backup/*.zip
+*.sql
+*.tar
+
+# Lõi cài đặt Odoo (tránh đẩy nhầm nếu nằm trong thư mục)
+odoo18/
+
+# Script hỗ trợ tạm thời
+/gen_d9.py
+/finish_d9_and_slides.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# File tạm Office, Draw.io & hệ điều hành
+~$*
+*.bkp
+.$*
+Thumbs.db
+.DS_Store

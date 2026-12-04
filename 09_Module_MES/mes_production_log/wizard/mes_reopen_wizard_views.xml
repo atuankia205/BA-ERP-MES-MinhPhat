@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_mes_reopen_wizard_form" model="ir.ui.view">
+        <field name="name">mes.log.reopen.wizard.form</field>
+        <field name="model">mes.log.reopen.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Mở lại phiếu đã xác nhận">
+                <group>
+                    <field name="model_name" invisible="1"/>
+                    <field name="res_id" invisible="1"/>
+                    <field name="reason" placeholder="Nhập lý do mở lại phiếu (sẽ được tự động lưu vào Chatter)..."/>
+                </group>
+                <footer>
+                    <button name="action_confirm_reopen" string="Xác nhận mở lại" type="object" class="btn-primary"/>
+                    <button string="Hủy" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

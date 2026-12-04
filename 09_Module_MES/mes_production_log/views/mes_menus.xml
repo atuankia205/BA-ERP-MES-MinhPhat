@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <menuitem
+        id="menu_mes_root"
+        name="Sản xuất Xưởng (MES)"
+        sequence="35"
+        groups="mes_production_log.group_mes_viewer"
+        web_icon="mes_production_log,static/description/icon.png"/>
+
+    <menuitem
+        id="menu_mes_production_log"
+        name="Nhật ký sản xuất"
+        parent="menu_mes_root"
+        action="action_mes_production_log"
+        sequence="10"
+        groups="mes_production_log.group_mes_viewer"/>
+
+    <menuitem
+        id="menu_mes_qc_inspection"
+        name="Phiếu kiểm lỗi QC"
+        parent="menu_mes_root"
+        action="action_mes_qc_inspection"
+        sequence="20"
+        groups="mes_production_log.group_mes_viewer"/>
+
+    <menuitem
+        id="menu_mes_reporting"
+        name="Báo cáo"
+        parent="menu_mes_root"
+        sequence="30"
+        groups="mes_production_log.group_mes_viewer"/>
+
+    <menuitem
+        id="menu_mes_output_report"
+        name="Sản lượng theo ca &amp; công đoạn"
+        parent="menu_mes_reporting"
+        action="action_mes_output_report"
+        sequence="10"
+        groups="mes_production_log.group_mes_viewer"/>
+
+    <menuitem
+        id="menu_mes_defect_report"
+        name="Tỷ lệ lỗi chính thức (QC)"
+        parent="menu_mes_reporting"
+        action="action_mes_defect_report"
+        sequence="20"
+        groups="mes_production_log.group_mes_viewer"/>
+
+    <menuitem
+        id="menu_mes_defect_comparison"
+        name="Đối chiếu lỗi Tổ trưởng – QC"
+        parent="menu_mes_reporting"
+        action="action_mes_defect_comparison"
+        sequence="30"
+        groups="mes_production_log.group_mes_viewer"/>
+</odoo>

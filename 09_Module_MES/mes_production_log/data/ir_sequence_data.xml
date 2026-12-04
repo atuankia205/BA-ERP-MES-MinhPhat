@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="seq_mes_production_log" model="ir.sequence">
+            <field name="name">Mã Nhật ký sản xuất</field>
+            <field name="code">mes.production.log</field>
+            <field name="prefix">LOG/%(year)s/</field>
+            <field name="padding">4</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="seq_mes_qc_inspection" model="ir.sequence">
+            <field name="name">Mã Phiếu kiểm lỗi QC</field>
+            <field name="code">mes.qc.inspection</field>
+            <field name="prefix">QC/%(year)s/</field>
+            <field name="padding">4</field>
+            <field name="company_id" eval="False"/>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- List View (Read-only SQL View) -->
+    <record id="view_mes_defect_comparison_list" model="ir.ui.view">
+        <field name="name">mes.defect.comparison.list</field>
+        <field name="model">mes.defect.comparison</field>
+        <field name="arch" type="xml">
+            <list string="Đối chiếu lỗi Tổ trưởng – QC" create="false" edit="false" delete="false"
+                  decoration-danger="is_alert">
+                <field name="production_id"/>
+                <field name="product_id"/>
+                <field name="date"/>
+                <field name="shift"/>
+                <field name="qty_defect_leader" sum="Tổng lỗi Tổ trưởng"/>
+                <field name="qty_checked_qc" sum="Tổng SL kiểm QC"/>
+                <field name="qty_defect_qc" sum="Tổng lỗi QC"/>
+                <field name="diff_qty" sum="Tổng chênh lệch"/>
+                <field name="diff_rate"/>
+                <field name="is_alert" widget="boolean"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Search View (có Group By: Lệnh sản xuất (MO) theo FRD 12.3) -->
+    <record id="view_mes_defect_comparison_search" model="ir.ui.view">
+        <field name="name">mes.defect.comparison.search</field>
+        <field name="model">mes.defect.comparison</field>
+        <field name="arch" type="xml">
+            <search string="Tìm kiếm Đối chiếu lỗi">
+                <field name="production_id"/>
+                <field name="product_id"/>
+                <filter string="Chỉ hiện dòng cảnh báo lệch" name="filter_alert" domain="[('is_alert', '=', True)]"/>
+                <filter string="Ca 1" name="filter_ca1" domain="[('shift', '=', 'ca1')]"/>
+                <filter string="Ca 2" name="filter_ca2" domain="[('shift', '=', 'ca2')]"/>
+                <group expand="0" string="Nhóm theo">
+                    <filter string="Lệnh sản xuất (MO)" name="group_mo" context="{'group_by': 'production_id'}"/>
+                    <filter string="Sản phẩm" name="group_product" context="{'group_by': 'product_id'}"/>
+                    <filter string="Ngày" name="group_date" context="{'group_by': 'date:day'}"/>
+                    <filter string="Ca" name="group_shift" context="{'group_by': 'shift'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- Pivot View -->
+    <record id="view_mes_defect_comparison_pivot" model="ir.ui.view">
+        <field name="name">mes.defect.comparison.pivot</field>
+        <field name="model">mes.defect.comparison</field>
+        <field name="arch" type="xml">
+            <pivot string="Đối chiếu lỗi Tổ trưởng – QC">
+                <field name="production_id" type="row"/>
+                <field name="date" interval="day" type="col"/>
+                <field name="qty_defect_leader" type="measure"/>
+                <field name="qty_defect_qc" type="measure"/>
+                <field name="qty_checked_qc" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_mes_defect_comparison" model="ir.actions.act_window">
+        <field name="name">Đối chiếu lỗi Tổ trưởng – QC</field>
+        <field name="res_model">mes.defect.comparison</field>
+        <field name="view_mode">list,pivot</field>
+        <field name="search_view_id" ref="view_mes_defect_comparison_search"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Chưa có dữ liệu đối chiếu (chỉ tổng hợp các Nhật ký sản xuất và Phiếu kiểm QC đã xác nhận).
+            </p>
+            <p>
+                Dòng tô đỏ là cờ cảnh báo chênh lệch vượt ngưỡng (mặc định 5%) để Quản đốc rà soát nguyên nhân,
+                không tự động kết luận sai phạm.
+            </p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,14 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_mes_log_viewer,mes.production.log.viewer,model_mes_production_log,group_mes_viewer,1,0,0,0
+access_mes_log_leader,mes.production.log.leader,model_mes_production_log,group_mes_leader,1,1,1,1
+access_mes_log_qc,mes.production.log.qc,model_mes_production_log,group_mes_qc,1,0,0,0
+access_mes_log_manager,mes.production.log.manager,model_mes_production_log,group_mes_manager,1,1,1,1
+access_mes_qc_viewer,mes.qc.inspection.viewer,model_mes_qc_inspection,group_mes_viewer,1,0,0,0
+access_mes_qc_leader,mes.qc.inspection.leader,model_mes_qc_inspection,group_mes_leader,1,0,0,0
+access_mes_qc_inspector,mes.qc.inspection.qc,model_mes_qc_inspection,group_mes_qc,1,1,1,1
+access_mes_qc_manager,mes.qc.inspection.manager,model_mes_qc_inspection,group_mes_manager,1,1,1,1
+access_mes_cmp_viewer,mes.defect.comparison.viewer,model_mes_defect_comparison,group_mes_viewer,1,0,0,0
+access_mes_cmp_leader,mes.defect.comparison.leader,model_mes_defect_comparison,group_mes_leader,1,0,0,0
+access_mes_cmp_qc,mes.defect.comparison.qc,model_mes_defect_comparison,group_mes_qc,1,0,0,0
+access_mes_cmp_manager,mes.defect.comparison.manager,model_mes_defect_comparison,group_mes_manager,1,0,0,0
+access_mes_reopen_manager,mes.log.reopen.wizard.manager,model_mes_log_reopen_wizard,group_mes_manager,1,1,1,1
